@@ -1,0 +1,31 @@
+.DS_Store
+*.pem
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Next.js (web)
+apps/web/.next/
+apps/web/out/
+# Expo / React Native (mobile)
+apps/mobile/.expo/
+apps/mobile/dist/
+apps/mobile/web-build/
+apps/mobile/expo-env.d.ts
+apps/mobile/ios/
+apps/mobile/android/
+
+# Logs & debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Vercel
+apps/web/.vercel
