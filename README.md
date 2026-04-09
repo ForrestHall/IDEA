@@ -24,6 +24,15 @@ Or run inside each app: `cd apps/web && npm run dev`, `cd apps/mobile && npm sta
 
 ## Supabase
 
+### Database & storage
+
+Apply the SQL migration once (creates tables, RLS, signup trigger, storage bucket):
+
+- See **[supabase/README.md](supabase/README.md)** and run  
+  [`supabase/migrations/20260409180000_initial_schema.sql`](supabase/migrations/20260409180000_initial_schema.sql) in the SQL Editor.
+
+### Env & auth URLs
+
 1. In the [Supabase dashboard](https://supabase.com/dashboard), open **Project Settings → API** and copy **Project URL** and **anon public** key.
 2. **Web:** create `apps/web/.env.local` from [`apps/web/.env.example`](apps/web/.env.example).
 3. **Mobile:** create `apps/mobile/.env` from [`apps/mobile/.env.example`](apps/mobile/.env) (Expo loads `EXPO_PUBLIC_*` from here).
